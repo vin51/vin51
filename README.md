@@ -86,7 +86,7 @@ $ cat ~/.profile
 | ✅ **Certified** | AWS Certified Cloud Practitioner |
 | 📚 **Training / Exam Prep** | Cisco CCNA — Routing & Switching, Enterprise Networking, Cybersecurity Ops |
 | 📚 **Completed** | IBM SkillsBuild — Cybersecurity & Cloud Computing Fundamentals |
-| 🎯 **Next Up** | CompTIA Security+ · AWS Solutions Architect – Associate |
+| 🎯 **Next Up** | AWS Solutions Architect – Associate |
 
 </div>
 
