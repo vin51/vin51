@@ -113,6 +113,7 @@ $ cat ~/.profile
 > 🔥 Documenting **pfSense** firewall configs and VPN setups as reusable runbooks
 > ☁️ Working through **AWS** hands-on labs (IAM, VPC, CloudWatch) toward Solutions Architect
 > 📖 Studying for **CompTIA Security+**
+> 🧰 Published a **Jira Service Management** lab: staff and vendor help portals, knowledge bases and automations. [jira-service-management-lab](https://github.com/vin51/jira-service-management-lab)
 
 <br/>
 
