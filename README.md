@@ -109,12 +109,11 @@ $ cat ~/.profile
 <!-- ═══════════════ CURRENTLY BUILDING ═══════════════ -->
 ## <img src="https://media.giphy.com/media/dpO0Mk1631Hk11rJ9j/giphy.gif" width="28"> Lab & Learning
 
-> 🧪 Building a home security lab — **Wazuh + Sysmon** on a sacrificial Windows VM to practice alert triage & detection tuning
-> 🔥 Documenting **pfSense** firewall configs and VPN setups as reusable runbooks
-> ☁️ Working through **AWS** hands-on labs (IAM, VPC, CloudWatch) toward Solutions Architect
-> 📖 Studying for **CompTIA Security+**
-<br>
-> 🧰 Published a **Jira Service Management** lab: staff and vendor help portals, knowledge bases and automations. [jira-service-management-lab](https://github.com/vin51/jira-service-management-lab)
+- 🧪 Building a home security lab — **Wazuh + Sysmon** on a sacrificial Windows VM to practice alert triage & detection tuning
+- 🔥 Documenting **pfSense** firewall configs and VPN setups as reusable runbooks
+- ☁️ Working through **AWS** hands-on labs (IAM, VPC, CloudWatch) toward Solutions Architect
+- 📖 Studying for **CompTIA Security+**
+- 🧰 Published a **Jira Service Management** lab: staff and vendor help portals, knowledge bases and automations. [jira-service-management-lab](https://github.com/vin51/jira-service-management-lab)
 
 <br/>
 
